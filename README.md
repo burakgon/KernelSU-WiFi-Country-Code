@@ -19,7 +19,7 @@ Android locks WiFi channels based on your region. Some countries block 5 GHz and
 
 ## Features
 
-- **140 country codes** — Every code from the official Linux wireless-regdb
+- **181 country codes** — Every code from the maintained Linux wireless-regdb
 - **WebUI configuration** — Search, select, and apply from KernelSU Manager
 - **Live status panel** — See current module state, active country code, and override status
 - **WiFi auto-restart** — Optionally toggles WiFi off/on after applying so changes take effect immediately
@@ -68,7 +68,7 @@ The country code and enabled state are read from a config file (`country.conf`) 
 | ES | Spain | NL | Netherlands | TW | Taiwan |
 | TR | Turkey | PL | Poland | HK | Hong Kong |
 
-...and 116 more available in the WebUI. Full list sourced from the official [Linux wireless-regdb](https://git.kernel.org/pub/scm/linux/kernel/git/sforshee/wireless-regdb.git/).
+...and 157 more available in the WebUI. The complete list is checked against the maintained [Linux wireless-regdb](https://git.kernel.org/pub/scm/linux/kernel/git/wens/wireless-regdb.git/) source.
 
 ## Requirements
 

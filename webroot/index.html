@@ -846,7 +846,7 @@
         const SVG_INFO    = '<svg class="log-icon info" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>';
         const SVG_RUNNING = '<svg class="log-icon running" viewBox="0 0 24 24"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></svg>';
 
-        // Source: Linux wireless-regdb (kernel.org) — all valid WiFi regulatory domains
+        // Source: git.kernel.org/pub/scm/linux/kernel/git/wens/wireless-regdb.git
         const COUNTRIES = [
             { code: "US", name: "United States", flag: "\u{1F1FA}\u{1F1F8}" },
             { code: "GB", name: "United Kingdom", flag: "\u{1F1EC}\u{1F1E7}" },
@@ -896,6 +896,7 @@
             { code: "BT", name: "Bhutan", flag: "\u{1F1E7}\u{1F1F9}" },
             { code: "BO", name: "Bolivia", flag: "\u{1F1E7}\u{1F1F4}" },
             { code: "BA", name: "Bosnia and Herzegovina", flag: "\u{1F1E7}\u{1F1E6}" },
+            { code: "BW", name: "Botswana", flag: "\u{1F1E7}\u{1F1FC}" },
             { code: "BN", name: "Brunei", flag: "\u{1F1E7}\u{1F1F3}" },
             { code: "BG", name: "Bulgaria", flag: "\u{1F1E7}\u{1F1EC}" },
             { code: "BF", name: "Burkina Faso", flag: "\u{1F1E7}\u{1F1EB}" },
@@ -919,10 +920,12 @@
             { code: "SV", name: "El Salvador", flag: "\u{1F1F8}\u{1F1FB}" },
             { code: "EE", name: "Estonia", flag: "\u{1F1EA}\u{1F1EA}" },
             { code: "ET", name: "Ethiopia", flag: "\u{1F1EA}\u{1F1F9}" },
+            { code: "FO", name: "Faroe Islands", flag: "\u{1F1EB}\u{1F1F4}" },
             { code: "GF", name: "French Guiana", flag: "\u{1F1EC}\u{1F1EB}" },
             { code: "PF", name: "French Polynesia", flag: "\u{1F1F5}\u{1F1EB}" },
             { code: "GE", name: "Georgia", flag: "\u{1F1EC}\u{1F1EA}" },
             { code: "GH", name: "Ghana", flag: "\u{1F1EC}\u{1F1ED}" },
+            { code: "GI", name: "Gibraltar", flag: "\u{1F1EC}\u{1F1EE}" },
             { code: "GR", name: "Greece", flag: "\u{1F1EC}\u{1F1F7}" },
             { code: "GL", name: "Greenland", flag: "\u{1F1EC}\u{1F1F1}" },
             { code: "GD", name: "Grenada", flag: "\u{1F1EC}\u{1F1E9}" },
@@ -938,6 +941,7 @@
             { code: "IR", name: "Iran", flag: "\u{1F1EE}\u{1F1F7}" },
             { code: "IE", name: "Ireland", flag: "\u{1F1EE}\u{1F1EA}" },
             { code: "IL", name: "Israel", flag: "\u{1F1EE}\u{1F1F1}" },
+            { code: "IM", name: "Isle of Man", flag: "\u{1F1EE}\u{1F1F2}" },
             { code: "JM", name: "Jamaica", flag: "\u{1F1EF}\u{1F1F2}" },
             { code: "JO", name: "Jordan", flag: "\u{1F1EF}\u{1F1F4}" },
             { code: "KZ", name: "Kazakhstan", flag: "\u{1F1F0}\u{1F1FF}" },
@@ -965,6 +969,7 @@
             { code: "MN", name: "Mongolia", flag: "\u{1F1F2}\u{1F1F3}" },
             { code: "ME", name: "Montenegro", flag: "\u{1F1F2}\u{1F1EA}" },
             { code: "MA", name: "Morocco", flag: "\u{1F1F2}\u{1F1E6}" },
+            { code: "NA", name: "Namibia", flag: "\u{1F1F3}\u{1F1E6}" },
             { code: "NP", name: "Nepal", flag: "\u{1F1F3}\u{1F1F5}" },
             { code: "AN", name: "Netherlands Antilles", flag: "\u{1F1E6}\u{1F1F3}" },
             { code: "NI", name: "Nicaragua", flag: "\u{1F1F3}\u{1F1EE}" },
@@ -994,9 +999,11 @@
             { code: "PM", name: "Saint Pierre and Miquelon", flag: "\u{1F1F5}\u{1F1F2}" },
             { code: "VC", name: "Saint Vincent and the Grenadines", flag: "\u{1F1FB}\u{1F1E8}" },
             { code: "WS", name: "Samoa", flag: "\u{1F1FC}\u{1F1F8}" },
+            { code: "SM", name: "San Marino", flag: "\u{1F1F8}\u{1F1F2}" },
             { code: "SA", name: "Saudi Arabia", flag: "\u{1F1F8}\u{1F1E6}" },
             { code: "SN", name: "Senegal", flag: "\u{1F1F8}\u{1F1F3}" },
             { code: "RS", name: "Serbia", flag: "\u{1F1F7}\u{1F1F8}" },
+            { code: "SX", name: "Sint Maarten", flag: "\u{1F1F8}\u{1F1FD}" },
             { code: "SK", name: "Slovakia", flag: "\u{1F1F8}\u{1F1F0}" },
             { code: "SI", name: "Slovenia", flag: "\u{1F1F8}\u{1F1EE}" },
             { code: "ZA", name: "South Africa", flag: "\u{1F1FF}\u{1F1E6}" },
@@ -1016,6 +1023,7 @@
             { code: "UY", name: "Uruguay", flag: "\u{1F1FA}\u{1F1FE}" },
             { code: "UZ", name: "Uzbekistan", flag: "\u{1F1FA}\u{1F1FF}" },
             { code: "VU", name: "Vanuatu", flag: "\u{1F1FB}\u{1F1FA}" },
+            { code: "VA", name: "Vatican City", flag: "\u{1F1FB}\u{1F1E6}" },
             { code: "VE", name: "Venezuela", flag: "\u{1F1FB}\u{1F1EA}" },
             { code: "VN", name: "Vietnam", flag: "\u{1F1FB}\u{1F1F3}" },
             { code: "WF", name: "Wallis and Futuna", flag: "\u{1F1FC}\u{1F1EB}" },
